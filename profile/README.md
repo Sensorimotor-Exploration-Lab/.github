@@ -1,13 +1,13 @@
 # Sensorimotor Exploration Laboratory
 
 **Queen's University — School of Kinesiology and Health Studies**  
-**Department of Neuromechanics**
 
-We study how sensory information shapes goal-directed actions. Our research spans motor control, visuomotor adaptation, multisensory integration, and movement science.
+
+We study how sensory information shapes goal-directed actions. Our research spans motor control, multisensory integration, and human movement science.
 
 ## Research Areas
 
-- **Visuomotor adaptation** — How the brain recalibrates reaching movements in response to altered visual feedback
+- **Motor Control** — How the brain used sensory information to control ongoing actions
 - **Multisensory integration** — Combining visual, proprioceptive, and vestibular signals for movement planning
 - **Neuromodulation** — Transcutaneous spinal stimulation (TSS) and galvanic vestibular stimulation (GVS)
 - **Motion capture & biomechanics** — Validation and application of markerless and marker-based tracking systems
@@ -15,7 +15,7 @@ We study how sensory information shapes goal-directed actions. Our research span
 
 ## Lab Director
 
-**Dr. Gerome Manson** — Assistant Professor, Department of Neuromechanics
+**Dr. Gerome Manson** — Assistant Professor, School of Kinesiology and Health Studies 
 
 ## Repository Structure
 
@@ -28,4 +28,6 @@ Each research project in this organization follows a standardized template to en
 
 ## Links
 
-- [Queen's SKHS](https://www.queensu.ca/skhs/)
+- [Queen's SKHS](https://skhs.queensu.ca/)
+- [Sensorimotor Exploration Lab website](https://neuromech.notion.site/Sensorimotor-Exploration-Lab-487a7fd544e8452195702c07fffce5ff)
+- [Senmolab Instagram](https://www.instagram.com/qu_senmolab/)
