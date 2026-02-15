@@ -13,9 +13,6 @@ We study how sensory information shapes goal-directed actions. Our research span
 - **Motion capture & biomechanics** — Validation and application of markerless and marker-based tracking systems
 - **Motor learning** — Skill acquisition, transfer, and retention across tasks
 
-## Lab Director
-
-**Dr. Gerome Manson** — Assistant Professor, School of Kinesiology and Health Studies 
 
 ## Repository Structure
 
